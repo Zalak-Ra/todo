@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "name": "event",
-=======
-  "name": "todo",
->>>>>>> 6c6c25b (Initial commit)
+  "name": "todo-app",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -12,9 +8,5 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "express": "^5.2.1"
-  }
+  "license": "ISC"
 }
